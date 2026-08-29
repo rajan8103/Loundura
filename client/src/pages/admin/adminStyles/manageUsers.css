@@ -1,0 +1,228 @@
+.users-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f5f7fb;
+}
+
+.users-container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.users-header h1 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.users-header p {
+  color: #6b7280;
+  margin-top: 8px;
+}
+
+.users-count {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+
+  background: white;
+
+  padding: 15px 25px;
+
+  border-radius: 18px;
+
+  color: #4f46e5;
+
+  font-weight: 600;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+/* FILTER */
+
+.users-filter {
+  display: flex;
+  gap: 20px;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 22px;
+
+  margin-bottom: 30px;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.search-box {
+  flex: 1;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  border: 1px solid #e5e7eb;
+
+  padding: 0 18px;
+
+  border-radius: 14px;
+}
+
+.search-box input {
+  width: 100%;
+
+  padding: 15px;
+
+  border: none;
+
+  outline: none;
+
+  font-size: 15px;
+}
+
+.role-select {
+  padding: 15px 25px;
+
+  border-radius: 14px;
+
+  border: 1px solid #e5e7eb;
+
+  outline: none;
+
+  cursor: pointer;
+}
+
+/* TABLE */
+
+.users-table-box {
+  background: white;
+
+  border-radius: 25px;
+
+  overflow: auto;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+}
+
+.users-table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  min-width: 800px;
+}
+
+.users-table th {
+  text-align: left;
+
+  padding: 20px;
+
+  background: #f8fafc;
+
+  color: #6b7280;
+}
+
+.users-table td {
+  padding: 20px;
+
+  border-bottom: 1px solid #eee;
+
+  color: #374151;
+}
+
+.users-table tr:hover {
+  background: #f8fbff;
+}
+
+/* ROLE */
+
+.role {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 8px 16px;
+
+  border-radius: 30px;
+
+  font-weight: 600;
+
+  font-size: 13px;
+}
+
+.role.admin {
+  background: #ede9fe;
+
+  color: #7c3aed;
+}
+
+.role.user {
+  background: #dcfce7;
+
+  color: #16a34a;
+}
+
+.no-user {
+  text-align: center;
+
+  padding: 50px;
+
+  color: #6b7280;
+}
+
+.users-loading,
+.users-error {
+  height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 24px;
+
+  font-weight: 600;
+}
+
+.users-error {
+  color: red;
+}
+
+@media (max-width: 768px) {
+  .users-page {
+    padding: 20px;
+  }
+
+  .users-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 20px;
+  }
+
+  .users-filter {
+    flex-direction: column;
+  }
+
+  .users-header h1 {
+    font-size: 28px;
+  }
+
+  .role-select {
+    width: 100%;
+  }
+}

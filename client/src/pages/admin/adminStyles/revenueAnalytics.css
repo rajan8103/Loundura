@@ -1,0 +1,200 @@
+.revenue-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f5f7fb;
+}
+
+.revenue-container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* HEADER */
+
+.revenue-header {
+  margin-bottom: 35px;
+}
+
+.revenue-header h1 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.revenue-header p {
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+/* CARDS */
+
+.revenue-cards {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+}
+
+.revenue-card {
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 25px;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+
+  transition: 0.3s;
+}
+
+.revenue-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.12);
+}
+
+.revenue-icon {
+  width: 70px;
+
+  height: 70px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: white;
+
+  font-size: 30px;
+
+  margin-bottom: 20px;
+}
+
+.green {
+  background: #22c55e;
+}
+
+.blue {
+  background: #3b82f6;
+}
+
+.purple {
+  background: #8b5cf6;
+}
+
+.revenue-card h3 {
+  color: #6b7280;
+
+  margin-bottom: 10px;
+}
+
+.revenue-card h2 {
+  font-size: 36px;
+
+  color: #111827;
+}
+
+/* MONTHLY BOX */
+
+.monthly-box {
+  margin-top: 45px;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 25px;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+}
+
+.monthly-box h2 {
+  font-size: 25px;
+
+  margin-bottom: 25px;
+}
+
+.monthly-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+.monthly-item {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  background: #f8fafc;
+
+  padding: 18px 22px;
+
+  border-radius: 15px;
+}
+
+.monthly-item span {
+  font-weight: 600;
+
+  color: #374151;
+}
+
+.monthly-item strong {
+  color: #16a34a;
+
+  font-size: 18px;
+}
+
+.empty {
+  color: #6b7280;
+}
+
+/* LOADING ERROR */
+
+.revenue-loading,
+.revenue-error {
+  height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 24px;
+
+  font-weight: 600;
+}
+
+.revenue-error {
+  color: red;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .revenue-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .revenue-page {
+    padding: 20px;
+  }
+
+  .revenue-header h1 {
+    font-size: 28px;
+  }
+
+  .revenue-card h2 {
+    font-size: 30px;
+  }
+}

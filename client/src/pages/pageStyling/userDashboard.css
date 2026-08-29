@@ -1,0 +1,423 @@
+/* ==========================
+   DASHBOARD PAGE
+========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.dashboard-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 90px 0;
+}
+
+.dashboard-container {
+  max-width: 1280px;
+  margin: auto;
+  padding: 0 25px;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.dashboard-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+
+  background: linear-gradient(135deg, #2563eb, #1e3a8a);
+
+  border-radius: 28px;
+
+  padding: 55px;
+
+  color: #fff;
+
+  margin-bottom: 45px;
+
+  overflow: hidden;
+
+  position: relative;
+}
+
+.dashboard-hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 320px;
+  height: 320px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  top: -120px;
+  right: -120px;
+}
+
+.dashboard-hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+  height: 220px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  bottom: -70px;
+  left: -70px;
+}
+
+.dashboard-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.dashboard-hero h1 {
+  font-size: 42px;
+
+  font-weight: 800;
+
+  margin-bottom: 15px;
+}
+
+.dashboard-hero p {
+  font-size: 18px;
+
+  opacity: 0.9;
+
+  line-height: 1.7;
+}
+
+/* ==========================
+   STATS
+========================== */
+
+.dashboard-stats {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 28px;
+
+  margin-bottom: 45px;
+}
+
+.dashboard-card {
+  background: #fff;
+
+  border-radius: 22px;
+
+  padding: 28px;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+
+  transition: 0.35s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+}
+
+.dashboard-card-icon {
+  width: 70px;
+
+  height: 70px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 18px;
+
+  font-size: 28px;
+
+  margin-bottom: 25px;
+}
+
+.dashboard-card h3 {
+  color: #64748b;
+
+  font-size: 18px;
+
+  margin-bottom: 12px;
+
+  font-weight: 600;
+}
+
+.dashboard-card h2 {
+  font-size: 36px;
+
+  color: #0f172a;
+
+  font-weight: 800;
+}
+
+/* Card Colors */
+
+.blue-bg {
+  background: #dbeafe;
+
+  color: #2563eb;
+}
+
+.yellow-bg {
+  background: #fef3c7;
+
+  color: #d97706;
+}
+
+.green-bg {
+  background: #dcfce7;
+
+  color: #16a34a;
+}
+
+.purple-bg {
+  background: #ede9fe;
+
+  color: #7c3aed;
+}
+
+/* ==========================
+   RECENT ORDERS
+========================== */
+
+.dashboard-orders {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 35px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-orders-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 30px;
+}
+
+.dashboard-orders-header h2 {
+  font-size: 30px;
+
+  color: #0f172a;
+}
+
+.dashboard-orders-header a {
+  color: #2563eb;
+
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.dashboard-orders-header a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================
+TABLE
+========================== */
+
+.dashboard-table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+.dashboard-table thead {
+  background: #f8fafc;
+}
+
+.dashboard-table th {
+  padding: 18px;
+
+  text-align: left;
+
+  color: #475569;
+
+  font-weight: 700;
+}
+
+.dashboard-table td {
+  padding: 18px;
+
+  border-top: 1px solid #e2e8f0;
+}
+
+.dashboard-table tbody tr {
+  transition: 0.3s;
+}
+
+.dashboard-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.dashboard-status {
+  display: inline-block;
+
+  padding: 8px 18px;
+
+  border-radius: 30px;
+
+  background: #dbeafe;
+
+  color: #2563eb;
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+/* ==========================
+   QUICK ACTIONS
+========================== */
+
+.dashboard-actions {
+  margin-top: 45px;
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 20px;
+}
+
+.dashboard-btn {
+  text-decoration: none;
+
+  padding: 15px 28px;
+
+  border-radius: 14px;
+
+  font-weight: 700;
+
+  transition: 0.3s;
+}
+
+.dashboard-btn-primary {
+  background: #2563eb;
+
+  color: #fff;
+}
+
+.dashboard-btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.dashboard-btn-outline {
+  border: 2px solid #2563eb;
+
+  color: #2563eb;
+}
+
+.dashboard-btn-outline:hover {
+  background: #2563eb;
+
+  color: #fff;
+}
+
+.dashboard-btn-success {
+  border: 2px solid #16a34a;
+
+  color: #16a34a;
+}
+
+.dashboard-btn-success:hover {
+  background: #16a34a;
+
+  color: #fff;
+}
+
+/* ==========================
+EMPTY STATE
+========================== */
+
+.dashboard-empty {
+  color: #64748b;
+
+  font-size: 17px;
+
+  padding: 30px 0;
+}
+
+/* ==========================
+RESPONSIVE
+========================== */
+
+@media (max-width: 1100px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-hero {
+    flex-direction: column;
+
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-page {
+    padding: 70px 0;
+  }
+
+  .dashboard-hero {
+    padding: 40px 25px;
+  }
+
+  .dashboard-hero h1 {
+    font-size: 34px;
+  }
+
+  .dashboard-orders {
+    padding: 20px;
+
+    overflow-x: auto;
+  }
+
+  .dashboard-table {
+    min-width: 700px;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-actions {
+    flex-direction: column;
+  }
+
+  .dashboard-btn {
+    text-align: center;
+  }
+
+  .dashboard-hero h1 {
+    font-size: 28px;
+  }
+
+  .dashboard-hero p {
+    font-size: 16px;
+  }
+}
